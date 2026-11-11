@@ -1,0 +1,13 @@
+# Auditoria técnica — [projeto e componente]
+- Data / commit/versão / localização do código:
+- Comportamento observado (não presumido):
+- Fluxo detalhado (entrada → lógica → IO → saída):
+- Dependências e mecanismos relevantes:
+- Por que esta solução existe? Alternativas possíveis:
+- Riscos (falhas, concorrência, segurança, performance):
+- Experimento/teste realizado para validar entendimento:
+- Falha investigada e evidência:
+- O que consigo explicar sem IA:
+- O que ainda não domino:
+- Fontes/documentação consultadas:
+- Assistência de IA (se houve) e validação própria:

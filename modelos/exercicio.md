@@ -1,0 +1,13 @@
+# Exercício — [título]
+- Data / pilar / origem do problema:
+- Entrada, saída e restrições:
+- Exemplo inventado por mim:
+- Hipótese / estratégia antes de codificar:
+- Solução Java: [link]
+- Testes de borda / evidência:
+- Complexidade de tempo:
+- Complexidade de espaço:
+- Por que funciona:
+- Abordagem alternativa:
+- Ajuda recebida (documentação / IA mentor / IA acelerador):
+- Reavaliação independente agendada:

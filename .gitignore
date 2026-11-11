@@ -1,0 +1,19 @@
+# IDE e sistema
+.idea/
+.vscode/
+.DS_Store
+*.iml
+
+# Java e builds
+target/
+build/
+out/
+*.class
+
+# Segredos e arquivos locais
+.env
+.env.*
+!.env.example
+*.log
+*.key
+*.pem

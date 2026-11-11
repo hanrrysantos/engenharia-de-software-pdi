@@ -1,0 +1,11 @@
+# Avaliação quinzenal — [semanas]
+- Data / horas reais do período:
+- Problema novo resolvido sem IA:
+- Explicação independente:
+- Código/testes/experimento (links):
+- Complexidade ou outra justificativa aplicável:
+- Dúvida investigada em documentação/debugger:
+- Decisão técnica e alternativa rejeitada:
+- Conceitos e níveis (0–4) com evidências:
+- Lacunas e reforços programados:
+- Próximo marco:
