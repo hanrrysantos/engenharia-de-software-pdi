@@ -5,18 +5,18 @@
 
 | Semana | Período | Planejado | Realizado | Status | Evidências / observações |
 |---|---|---:|---:|---|---|
-| 01 | 11/11–17/11 | 18h | — | não iniciado | [Semana](cronograma/semana-01.md) |
-| 02 | 18/11–24/11 | 18h | — | não iniciado | [Semana](cronograma/semana-02.md) |
-| 03 | 25/11–01/12 | 18h | — | não iniciado | [Semana](cronograma/semana-03.md) |
-| 04 | 02/12–08/12 | 18h | — | não iniciado | [Semana](cronograma/semana-04.md) |
-| 05 | 09/12–15/12 | 18h | — | não iniciado | [Semana](cronograma/semana-05.md) |
-| 06 | 16/12–22/12 | 18h | — | não iniciado | [Semana](cronograma/semana-06.md) |
-| 07 | 23/12–29/12 | 18h | — | não iniciado | [Semana](cronograma/semana-07.md) |
-| 08 | 30/12–05/01 | 18h | — | não iniciado | [Semana](cronograma/semana-08.md) |
-| 09 | 06/01–12/01 | 18h | — | não iniciado | [Semana](cronograma/semana-09.md) |
-| 10 | 13/01–19/01 | 18h | — | não iniciado | [Semana](cronograma/semana-10.md) |
-| 11 | 20/01–26/01 | 18h | — | não iniciado | [Semana](cronograma/semana-11.md) |
-| 12 | 27/01–02/02 | 18h | — | não iniciado | [Semana](cronograma/semana-12.md) |
+| 01 | 18/11–24/11 | 18h | — | não iniciado | [Semana](cronograma/semana-01.md) |
+| 02 | 25/11–01/12 | 18h | — | não iniciado | [Semana](cronograma/semana-02.md) |
+| 03 | 02/12–08/12 | 18h | — | não iniciado | [Semana](cronograma/semana-03.md) |
+| 04 | 09/12–15/12 | 18h | — | não iniciado | [Semana](cronograma/semana-04.md) |
+| 05 | 16/12–22/12 | 18h | — | não iniciado | [Semana](cronograma/semana-05.md) |
+| 06 | 23/12–29/12 | 18h | — | não iniciado | [Semana](cronograma/semana-06.md) |
+| 07 | 30/12–05/01 | 18h | — | não iniciado | [Semana](cronograma/semana-07.md) |
+| 08 | 06/01–12/01 | 18h | — | não iniciado | [Semana](cronograma/semana-08.md) |
+| 09 | 13/01–19/01 | 18h | — | não iniciado | [Semana](cronograma/semana-09.md) |
+| 10 | 20/01–26/01 | 18h | — | não iniciado | [Semana](cronograma/semana-10.md) |
+| 11 | 27/01–02/02 | 18h | — | não iniciado | [Semana](cronograma/semana-11.md) |
+| 12 | 03/02–09/02 | 18h | — | não iniciado | [Semana](cronograma/semana-12.md) |
 
 ## Mapa de domínio (atualize com evidências)
 

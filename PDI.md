@@ -7,7 +7,7 @@ Desenvolver autonomia como engenheiro de software com foco em **backend Java**, 
 
 | Parâmetro | Definição |
 |---|---|
-| Início / fim | **11/11/2026 a 02/02/2027**, em 12 períodos de 7 dias |
+| Início / fim | **18/11/2026 a 09/02/2027**, em 12 períodos de 7 dias |
 | Dedicação | **18h/semana**, 6 sessões de 3h, com 1 dia livre |
 | Total planejado | **216h** (não é garantia de tempo efetivamente estudado) |
 | Equilíbrio | Fundamentos gerais + Java backend |
@@ -27,8 +27,8 @@ Desenvolver autonomia como engenheiro de software com foco em **backend Java**, 
 - Cobertura seletiva e integrada: matemática, paradigmas, infraestrutura e segurança.
 - A etiqueta **Essencial** nos arquivos dos pilares significa importante na formação de longo prazo, **não** que todo tópico receberá nível 3 nestas 12 semanas.
 
-## Marco especial: maratona de 19/11/2026
-É uma **avaliação prática inicial**, não a finalidade do PDI. Registre problemas enfrentados, escolhas, dificuldades e aprendizados. Não use o resultado da competição como único indicador de evolução.
+## Maratonas e competições
+São opcionais e **não** são a finalidade do PDI. Quando participar, registre problemas enfrentados, escolhas e aprendizados, e conte como prática apenas se substituir uma sessão. Não use resultado de competição como indicador único de evolução.
 
 ## Critérios de domínio
 
