@@ -2,9 +2,9 @@
 
 **Período:** 10/02/2027 a 16/02/2027  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
-**Pilares:** 6 (concorrência), 3 (medição vs análise), 9 (lei de Amdahl, percentis).
+**Temas:** concorrência, medição vs análise, lei de Amdahl, percentis.
 
-> As convenções são as mesmas da [semana 1](semana-01.md#como-usar-esta-página). Os experimentos desta semana ficam em `exercicios/semana-08/`.
+> Como estudar: [README](../README.md). Os experimentos desta semana ficam em `exercicios/semana-08/`.
 
 **Leitura base:** [Oracle Tutorial — Concurrency](https://docs.oracle.com/javase/tutorial/essential/concurrency/index.html). **Livro de apoio:** *Java Concurrency in Practice*, de Brian Goetz, capítulos 1 a 3 e 6 a 8.
 
@@ -114,7 +114,7 @@
 
 **Estudar**
 - **Throughput** (operações por segundo) vs **latência** (tempo por operação), e os **percentis** p50, p95 e p99 em vez da média.
-- Pilar 9: a **lei de Amdahl** e o limite de ganho quando parte do trabalho é sequencial.
+- Matemática: a **lei de Amdahl** e o limite de ganho quando parte do trabalho é sequencial.
 - As armadilhas dos *microbenchmarks*: warm-up, eliminação de código morto pelo JIT, GC e variação de CPU. Por isso existe o **JMH**.
 - *Profiling* em nível introdutório: o JFR (*Java Flight Recorder*) e o JDK Mission Control.
 
@@ -132,33 +132,23 @@
 
 ---
 
-### Sessão 6 — Avaliação quinzenal 4: experimento e defesa técnica
+### Sessão 6 — Avaliação 4: experimento e defesa técnica
 
 **Tempo:** cerca de 100 min de experimento e 80 min de defesa e registro.
 
-Copie [`modelos/avaliacao-quinzenal.md`](../modelos/avaliacao-quinzenal.md) para `diagnosticos/AAAA-MM-DD-quinzenal-4.md`.
+Registre em `exercicios/semana-08/avaliacao.md`.
 
 **Avaliação (sem IA, com documentação permitida):** implemente **do zero** um "contador de acessos por URL" concorrente. Várias threads leem linhas de log e incrementam a contagem.
 1. Faça primeiro uma versão **ingênua** com `HashMap` e demonstre o erro (contagem errada ou exceção).
 2. Corrija e justifique a escolha (`ConcurrentHashMap` com `merge`, lock ou outra estratégia).
 3. Meça o throughput com 1, 2, 4 e 8 threads.
-4. Escreva a **defesa técnica** usando [`modelos/decisao-tecnica.md`](../modelos/decisao-tecnica.md): o risco, a correção, o limite do ganho e as alternativas rejeitadas.
+4. Escreva a **defesa técnica**: o risco, a correção, o limite do ganho e as alternativas rejeitadas.
 
-**Registro:** atualize os níveis do pilar 6 em [`progresso.md`](../progresso.md).
+**Registro:** atualize o diário.
 
 ---
 
 ## Entregável da semana
 Um experimento concorrente com explicação do risco, da correção e do limite.
 
-## Registro de execução
-- **Horas previstas / realizadas:** 18h / __ h
-- **Evidências (links):**
-- **O que expliquei sem consultar:**
-- **O que precisei pesquisar:**
-- **Uso de IA (nenhum / mentor / acelerador):**
-- **Lacunas e pré-requisitos:**
-- **Revisões D+1 / D+3 / D+7 / D+14 agendadas:**
-- **Nível de domínio antes → depois, com justificativa:**
-
-> Ao iniciar um tema, ajuste profundidade conforme o diagnóstico. Se o diagnóstico mostrar domínio de um tópico, encurte a sessão correspondente e invista o tempo nas lacunas.
+> **Terminou?** Registre em [DIARIO.md](../DIARIO.md) e marque a semana no [README](../README.md).

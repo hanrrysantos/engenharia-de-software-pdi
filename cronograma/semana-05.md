@@ -2,9 +2,9 @@
 
 **Período:** 20/01/2027 a 26/01/2027  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
-**Pilares:** 5 (Java Core e OO), 10 (passagem de parâmetros e tipagem), 8 (design e testes).
+**Temas:** Java Core e OO, passagem de parâmetros e tipagem, design e testes.
 
-> As convenções são as mesmas da [semana 1](semana-01.md#como-usar-esta-página). Os exercícios desta semana ficam em `exercicios/semana-05/`.
+> Como estudar: [README](../README.md). Os exercícios desta semana ficam em `exercicios/semana-05/`.
 
 **Livro de apoio (opcional, recomendado):** *Effective Java*, 3ª ed., de Joshua Bloch. Os itens citados abaixo pertencem a ele.
 
@@ -100,7 +100,7 @@
 - O polimorfismo e o *dynamic dispatch*: qual método é chamado é decidido em tempo de execução.
 - **Composição vs herança:** o problema da classe base frágil.
 - `sealed` interfaces (Java 17+) como hierarquia fechada.
-- Pilar 10: a orientação a objetos como paradigma, e o que ela resolve e o que complica.
+- Linguagens: a orientação a objetos como paradigma, e o que ela resolve e o que complica.
 
 **Ler**
 - [Oracle Tutorial — Interfaces and Inheritance](https://docs.oracle.com/javase/tutorial/java/IandI/index.html)
@@ -148,7 +148,7 @@
 
 **Revisão ativa:** explique de memória a passagem por valor, o contrato de equals/hashCode, os invariantes, composição e checked vs unchecked. Depois confira nas suas notas.
 
-**Miniaplicação (sem Spring; IA só em modo acelerador para boilerplate).** Construa um **controle de estoque** de console em `exercicios/semana-05/estoque/`:
+**Miniaplicação (sem Spring; IA só para código repetitivo).** Construa um **controle de estoque** de console em `exercicios/semana-05/estoque/`:
 - O `Produto` com `equals`/`hashCode` coerentes e o `Estoque` com invariantes (quantidade ≥ 0).
 - As operações: cadastrar, dar entrada, dar saída (com exceção de domínio), buscar por código e listar.
 - Uma interface `Repositorio` com implementação em memória (`HashMap`), pensada para trocar depois.
@@ -162,14 +162,4 @@ Esta aplicação será **estendida na semana 6**.
 ## Entregável da semana
 O projeto Java simples (estoque) com testes e uma explicação de igualdade e coleções.
 
-## Registro de execução
-- **Horas previstas / realizadas:** 18h / __ h
-- **Evidências (links):**
-- **O que expliquei sem consultar:**
-- **O que precisei pesquisar:**
-- **Uso de IA (nenhum / mentor / acelerador):**
-- **Lacunas e pré-requisitos:**
-- **Revisões D+1 / D+3 / D+7 / D+14 agendadas:**
-- **Nível de domínio antes → depois, com justificativa:**
-
-> Ao iniciar um tema, ajuste profundidade conforme o diagnóstico. Se o diagnóstico mostrar domínio de um tópico, encurte a sessão correspondente e invista o tempo nas lacunas.
+> **Terminou?** Registre em [DIARIO.md](../DIARIO.md) e marque a semana no [README](../README.md).

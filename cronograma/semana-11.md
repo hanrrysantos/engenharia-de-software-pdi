@@ -2,10 +2,10 @@
 
 **Período:** 03/03/2027 a 09/03/2027  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
-**Pilares:** 8 (testes, depuração, design, refatoração), 12 (segurança), 11 (Docker, CI, logs).  
-**Observação:** os pilares 8, 11 e 12 têm cobertura **seletiva e integrada**. Use a aplicação Spring da semana 10 como laboratório.
+**Temas:** testes, depuração, design, refatoração, segurança, Docker, CI, logs.  
+**Observação:** engenharia, infraestrutura e segurança têm cobertura **seletiva e integrada**. Use a aplicação Spring da semana 10 como laboratório.
 
-> As convenções são as mesmas da [semana 1](semana-01.md#como-usar-esta-página). Os arquivos desta semana ficam em `exercicios/semana-11/`.
+> Como estudar: [README](../README.md). Os arquivos desta semana ficam em `exercicios/semana-11/`.
 
 ---
 
@@ -64,7 +64,7 @@
 **Tempo:** cerca de 40 min de estudo, 110 min de prática e 30 min de explicação.
 
 **Estudar**
-- O roteiro de [METODOLOGIA.md](../METODOLOGIA.md) ("Quando travar"): esperado vs ocorrido, reprodução mínima, hipótese e uma mudança por vez.
+- O roteiro "Quando travar" do [README](../README.md): esperado vs ocorrido, reprodução mínima, hipótese e uma mudança por vez.
 - Os recursos do debugger: *breakpoint* condicional, *exception breakpoint*, *evaluate expression*, *step into/over/out*, *watches* e *drop frame*.
 - A leitura do stack trace: a exceção raiz, o `Caused by` e os frames do seu código vs os do framework.
 - **`git bisect`** para achar o commit que introduziu um bug.
@@ -164,14 +164,4 @@
 ## Entregável da semana
 Uma refatoração pequena com testes e uma nota de risco de segurança (injeção ou autorização), mais a aplicação rodando em Docker com CI.
 
-## Registro de execução
-- **Horas previstas / realizadas:** 18h / __ h
-- **Evidências (links):**
-- **O que expliquei sem consultar:**
-- **O que precisei pesquisar:**
-- **Uso de IA (nenhum / mentor / acelerador):**
-- **Lacunas e pré-requisitos:**
-- **Revisões D+1 / D+3 / D+7 / D+14 agendadas:**
-- **Nível de domínio antes → depois, com justificativa:**
-
-> Ao iniciar um tema, ajuste profundidade conforme o diagnóstico. Se o diagnóstico mostrar domínio de um tópico, encurte a sessão correspondente e invista o tempo nas lacunas.
+> **Terminou?** Registre em [DIARIO.md](../DIARIO.md) e marque a semana no [README](../README.md).

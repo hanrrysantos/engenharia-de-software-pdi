@@ -2,9 +2,9 @@
 
 **Período:** 06/01/2027 a 12/01/2027  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
-**Pilares:** 2 (estruturas), 3 (custo das operações), 5 (API Java), 4 (problemas).
+**Temas:** estruturas, custo das operações, API Java, problemas.
 
-> As convenções são as mesmas da [semana 1](semana-01.md#como-usar-esta-página). Os exercícios desta semana ficam em `exercicios/semana-03/`.
+> Como estudar: [README](../README.md). Os exercícios desta semana ficam em `exercicios/semana-03/`.
 
 **Leitura base da semana:** [Oracle Tutorial — Collections](https://docs.oracle.com/javase/tutorial/collections/index.html), com as seções *Interfaces* e *Implementations*.
 
@@ -68,7 +68,7 @@
 - A ideia de **tabela hash**: `hashCode` → índice do *bucket* → `equals` para confirmar.
 - Por que `contains` custa O(1) em média, e quando degrada (muitas colisões).
 - A ordem: `HashSet` não tem ordem garantida, `LinkedHashSet` mantém a ordem de inserção e `TreeSet` mantém os elementos ordenados (O(log n)).
-- As operações de conjunto `addAll`, `retainAll` e `removeAll` (união, interseção e diferença, que vêm do pilar 9).
+- As operações de conjunto `addAll`, `retainAll` e `removeAll` (união, interseção e diferença).
 - A prévia do problema da semana 5: o que acontece se um objeto **mutável** muda depois de entrar no `HashSet`?
 
 **Ler**
@@ -151,21 +151,11 @@
 
 Em seguida, resolva **1 problema inédito** (Easy ou Medium) que exija `Map` ou `Set`, com README completo.
 
-**Registro:** use [`modelos/decisao-tecnica.md`](../modelos/decisao-tecnica.md) para **um** dos cenários, preencha o registro abaixo e agende as revisões.
+**Registro:** escreva uma decisão técnica curta para **um** dos cenários: contexto, alternativas, escolha e o que você perde com ela. Atualize o diário.
 
 ---
 
 ## Entregável da semana
 Um problema novo resolvido com Map/Set e a justificativa comparada a uma alternativa. Inclua também a tabela de estruturas feita de memória e corrigida.
 
-## Registro de execução
-- **Horas previstas / realizadas:** 18h / __ h
-- **Evidências (links):**
-- **O que expliquei sem consultar:**
-- **O que precisei pesquisar:**
-- **Uso de IA (nenhum / mentor / acelerador):**
-- **Lacunas e pré-requisitos:**
-- **Revisões D+1 / D+3 / D+7 / D+14 agendadas:**
-- **Nível de domínio antes → depois, com justificativa:**
-
-> Ao iniciar um tema, ajuste profundidade conforme o diagnóstico. Se o diagnóstico mostrar domínio de um tópico, encurte a sessão correspondente e invista o tempo nas lacunas.
+> **Terminou?** Registre em [DIARIO.md](../DIARIO.md) e marque a semana no [README](../README.md).

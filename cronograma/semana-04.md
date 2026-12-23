@@ -2,10 +2,10 @@
 
 **Período:** 13/01/2027 a 19/01/2027  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
-**Pilares:** 2 (ordenação, busca, recursão), 3 (custo), 4 (padrões), 9 (indução, recorrências simples).  
+**Temas:** ordenação, busca, recursão, custo, padrões, indução, recorrências simples.  
 **Observação:** não é preciso forçar técnicas avançadas de programação competitiva.
 
-> As convenções são as mesmas da [semana 1](semana-01.md#como-usar-esta-página). Os exercícios desta semana ficam em `exercicios/semana-04/`.
+> Como estudar: [README](../README.md). Os exercícios desta semana ficam em `exercicios/semana-04/`.
 
 ---
 
@@ -87,7 +87,7 @@
 **Estudar**
 - Os elementos da recursão: caso base, progresso em direção a ele e a chamada recursiva.
 - A **pilha de chamadas**: cada chamada tem seu *frame*, com variáveis locais e endereço de retorno. A `StackOverflowError` aparece quando a pilha estoura.
-- Pilar 9: a **indução** matemática como forma de justificar que a recursão está correta.
+- Matemática: a **indução** matemática como forma de justificar que a recursão está correta.
 - Recursão vs iteração, e o custo da Fibonacci ingênua (exponencial) contra a versão com memoização.
 - Recorrências simples: `T(n) = T(n−1) + O(1)` resulta em O(n), e `T(n) = 2T(n/2) + O(n)` resulta em O(n log n).
 
@@ -128,32 +128,22 @@
 
 ---
 
-### Sessão 6 — Avaliação quinzenal 2: problemas inéditos, explicação e correção
+### Sessão 6 — Avaliação 2: problemas inéditos, explicação e correção
 
 **Tempo:** cerca de 100 min de avaliação, 40 min de correção e 40 min de registro.
 
-Copie [`modelos/avaliacao-quinzenal.md`](../modelos/avaliacao-quinzenal.md) para `diagnosticos/AAAA-MM-DD-quinzenal-2.md`.
+Registre em `exercicios/semana-04/avaliacao.md`.
 
 **Avaliação (sem IA)**
 - Resolva **3 problemas inéditos** (Easy ou Medium) em 30 min cada: um de **busca binária**, um de **recursão** e um de **varredura** (two pointers ou janela).
 - Para cada um, registre a complexidade, os casos extremos testados e "o que quebraria a solução".
-- Ao final, compare cada um com uma solução de referência (editorial ou discussão). Se a sua errou ou foi pior, **reescreva do zero, sem olhar**, e agende uma variação para D+3.
+- Ao final, compare cada um com uma solução de referência (editorial ou discussão). Se a sua errou ou foi pior, **reescreva do zero, sem olhar**, e coloque uma variação em "Refazer".
 
-**Registro:** atualize os níveis dos pilares 2, 3 e 4 em [`progresso.md`](../progresso.md) e faça as revisões pendentes das semanas 2 e 3.
+**Registro:** atualize o diário e refaça os itens pendentes das semanas 2 e 3.
 
 ---
 
 ## Entregável da semana
-Uma estratégia de varredura e uma de busca/recursão resolvidas, com testes e a avaliação quinzenal 2. Inclua também a tabela de dobra dos algoritmos de ordenação.
+Uma estratégia de varredura e uma de busca/recursão resolvidas, com testes e a avaliação 2. Inclua também a tabela de dobra dos algoritmos de ordenação.
 
-## Registro de execução
-- **Horas previstas / realizadas:** 18h / __ h
-- **Evidências (links):**
-- **O que expliquei sem consultar:**
-- **O que precisei pesquisar:**
-- **Uso de IA (nenhum / mentor / acelerador):**
-- **Lacunas e pré-requisitos:**
-- **Revisões D+1 / D+3 / D+7 / D+14 agendadas:**
-- **Nível de domínio antes → depois, com justificativa:**
-
-> Ao iniciar um tema, ajuste profundidade conforme o diagnóstico. Se o diagnóstico mostrar domínio de um tópico, encurte a sessão correspondente e invista o tempo nas lacunas.
+> **Terminou?** Registre em [DIARIO.md](../DIARIO.md) e marque a semana no [README](../README.md).

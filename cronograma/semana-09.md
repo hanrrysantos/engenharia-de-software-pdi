@@ -2,10 +2,10 @@
 
 **Período:** 17/02/2027 a 23/02/2027  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
-**Pilares:** 7 (redes, HTTP, SQL, transações), 6 (sockets e concorrência no banco), 12 (HTTPS, em nível de visão geral).  
+**Temas:** redes, HTTP, SQL, transações, sockets e concorrência no banco, visão geral de HTTPS.  
 **Observação:** use um banco local de demonstração, **sem dados pessoais**.
 
-> As convenções são as mesmas da [semana 1](semana-01.md#como-usar-esta-página). Os arquivos desta semana ficam em `exercicios/semana-09/`.
+> Como estudar: [README](../README.md). Os arquivos desta semana ficam em `exercicios/semana-09/`.
 
 **Ambiente:** suba um PostgreSQL local com Docker:
 ```bash
@@ -46,7 +46,7 @@ docker exec -it pdi-pg psql -U postgres
 
 **Estudar**
 - O TCP: o *handshake* de 3 vias, a conexão confiável e ordenada, e as portas.
-- O HTTPS e o TLS em visão geral: certificado, confidencialidade e integridade (pilar 12).
+- O HTTPS e o TLS em visão geral: certificado, confidencialidade e integridade.
 - As mensagens HTTP: linha inicial, cabeçalhos (`Content-Type`, `Accept`, `Authorization`, `Cache-Control`) e corpo.
 - Os métodos **seguros** e **idempotentes**, e por que isso importa para os *retries* (semana 10).
 - O servidor: socket aceito, thread ou *worker*, roteamento e resposta (relacione com a semana 8).
@@ -149,27 +149,17 @@ docker exec -it pdi-pg psql -U postgres
 
 **Revisão ativa:** sem consultar, explique DNS → TCP → TLS → HTTP, os joins, o B-tree, o EXPLAIN e o lost update.
 
-**Rastreamento:** em um projeto seu (ReconPay ou outro, ver [projetos/README.md](../projetos/README.md)) ou no servidor da sessão 2 ligado ao Postgres:
+**Rastreamento:** em um projeto seu (ReconPay ou outro) ou no servidor da sessão 2 ligado ao Postgres:
 1. Escolha **uma rota** que lê e grava no banco.
 2. Rastreie: a requisição (com `curl -v`), o *handler* ou controller, o SQL executado (habilite o log de SQL), a transação e a resposta.
 3. Desenhe o **diagrama de sequência** (cliente → rede → servidor → banco → resposta).
 4. Rode `EXPLAIN ANALYZE` na consulta principal e escreva uma nota: ela usa índice? Há risco de lost update?
 
-**Registro:** atualize os níveis do pilar 7 em [`progresso.md`](../progresso.md).
+**Registro:** atualize o diário.
 
 ---
 
 ## Entregável da semana
 O diagrama da requisição e uma nota sobre a consulta e a transação.
 
-## Registro de execução
-- **Horas previstas / realizadas:** 18h / __ h
-- **Evidências (links):**
-- **O que expliquei sem consultar:**
-- **O que precisei pesquisar:**
-- **Uso de IA (nenhum / mentor / acelerador):**
-- **Lacunas e pré-requisitos:**
-- **Revisões D+1 / D+3 / D+7 / D+14 agendadas:**
-- **Nível de domínio antes → depois, com justificativa:**
-
-> Ao iniciar um tema, ajuste profundidade conforme o diagnóstico. Se o diagnóstico mostrar domínio de um tópico, encurte a sessão correspondente e invista o tempo nas lacunas.
+> **Terminou?** Registre em [DIARIO.md](../DIARIO.md) e marque a semana no [README](../README.md).

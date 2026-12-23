@@ -2,10 +2,10 @@
 
 **Período:** 03/02/2027 a 09/02/2027  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
-**Pilares:** 6 (sistemas, SO, JVM), 10 (compilação, bytecode, JIT), 11 (Linux).  
+**Temas:** sistemas, SO, JVM, compilação, bytecode, JIT, Linux.  
 **Observação:** as sessões **prioritárias** estão marcadas com ⭐.
 
-> As convenções são as mesmas da [semana 1](semana-01.md#como-usar-esta-página). Os experimentos desta semana ficam em `exercicios/semana-07/`.
+> Como estudar: [README](../README.md). Os experimentos desta semana ficam em `exercicios/semana-07/`.
 
 **Ambiente:** o macOS não tem `/proc` nem `free`, então use um container **Ubuntu com Docker** para os experimentos Linux e instale o JDK 21 dentro dele. No Windows, a alternativa é o [WSL2](https://learn.microsoft.com/windows/wsl/install).
 ```bash
@@ -96,7 +96,7 @@ Para abrir outro terminal no mesmo container, use `docker exec -it pdi-linux bas
 
 **Estudar**
 - `javac` gera bytecode (`.class`), a JVM interpreta e o **JIT** (C1/C2) compila os trechos "quentes".
-- Pilar 10: compilação vs interpretação vs JIT, e tipagem estática.
+- Linguagens: compilação vs interpretação vs JIT, e tipagem estática.
 - O *class loading*: as fases de carga, ligação e **inicialização**, e quando um bloco `static` roda.
 - O **garbage collector**: alcançabilidade a partir das *GC roots*, a hipótese geracional (young/old) e o G1 como padrão. As pausas existem.
 
@@ -111,7 +111,7 @@ Para abrir outro terminal no mesmo container, use `docker exec -it pdi-linux bas
 3. Rode um laço quente com `-XX:+PrintCompilation` e observe o método sendo compilado pelo JIT. Relacione isso com o *warm-up* da semana 2.
 4. Rode um programa que cria muitos objetos temporários com `-Xlog:gc` e interprete 3 linhas do log.
 
-**Explicar sem consultar:** desenhe o percurso **código Java → bytecode → JVM (interpretador/JIT) → SO → CPU**. É a evidência de nível 3 do pilar 6.
+**Explicar sem consultar:** desenhe o percurso **código Java → bytecode → JVM (interpretador/JIT) → SO → CPU**. É a principal evidência da semana.
 
 ---
 
@@ -148,21 +148,11 @@ Para abrir outro terminal no mesmo container, use `docker exec -it pdi-linux bas
 - Um experimento reproduzível (comandos e resultado) que demonstre **um** ponto do diagrama, como o JIT, o GC ou um OOM.
 - Os limites do que você sabe: o que ficou só no nível conceitual.
 
-**Registro:** atualize os níveis dos pilares 6, 10 e 11 em [`progresso.md`](../progresso.md).
+**Registro:** atualize o diário.
 
 ---
 
 ## Entregável da semana
 O fluxo de execução Java documentado, com um experimento simples.
 
-## Registro de execução
-- **Horas previstas / realizadas:** 18h / __ h
-- **Evidências (links):**
-- **O que expliquei sem consultar:**
-- **O que precisei pesquisar:**
-- **Uso de IA (nenhum / mentor / acelerador):**
-- **Lacunas e pré-requisitos:**
-- **Revisões D+1 / D+3 / D+7 / D+14 agendadas:**
-- **Nível de domínio antes → depois, com justificativa:**
-
-> Ao iniciar um tema, ajuste profundidade conforme o diagnóstico. Se o diagnóstico mostrar domínio de um tópico, encurte a sessão correspondente e invista o tempo nas lacunas.
+> **Terminou?** Registre em [DIARIO.md](../DIARIO.md) e marque a semana no [README](../README.md).

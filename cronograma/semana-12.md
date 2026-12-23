@@ -2,10 +2,10 @@
 
 **Período:** 10/03/2027 a 16/03/2027  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
-**Pilares:** todos, com ênfase em comprovar o nível 3 nos conteúdos selecionados.  
-**Observação:** a meta é **comprovar o progresso**, não declarar domínio pleno de todos os pilares.
+**Temas:** todos os do ciclo.  
+**Observação:** a meta é **comprovar o progresso**, não declarar domínio pleno de todos os temas.
 
-> As convenções são as mesmas da [semana 1](semana-01.md#como-usar-esta-página). Os arquivos desta semana ficam em `exercicios/semana-12/` e `diagnosticos/`.
+> Como estudar: [README](../README.md). Os arquivos desta semana ficam em `exercicios/semana-12/`.
 
 **Regra da semana:** as sessões 2, 3 e 5 são **avaliação**. Não use IA em nenhum modo; a documentação oficial é permitida. Para garantir problemas inéditos, peça a outra pessoa que escolha os enunciados, ou sorteie-os antes da semana entre problemas que você **nunca abriu**.
 
@@ -16,11 +16,11 @@
 **Tempo:** cerca de 60 min de levantamento, 90 min de recuperação e 30 min de planejamento.
 
 **Levantamento**
-- Releia [`progresso.md`](../progresso.md), as avaliações quinzenais 1 a 5 e os campos "Lacunas" de todas as semanas.
-- Monte uma tabela: o pilar, o nível declarado, **a evidência que o comprova** (link) e se a evidência é independente e inédita.
-- Marque como "reavaliar" qualquer nível 3 que não tenha evidência independente (ver [AVALIACAO.md](../AVALIACAO.md)).
+- Releia o [DIARIO.md](../DIARIO.md) e as avaliações das semanas 2, 4, 6, 8 e 10.
+- Monte uma tabela: o tema, se você consegue fazer sozinho e **a evidência que comprova** (link), feita sem ajuda em um problema novo.
+- O que não tiver evidência volta para a lista "Refazer".
 
-**Recuperação (escolha as 2 lacunas mais críticas dos pilares 1 a 6)**
+**Recuperação (escolha as 2 lacunas mais críticas das semanas 1 a 8)**
 - Para cada uma, faça uma variação **nova** de um exercício já feito e registre o resultado.
 
 **Planejamento:** defina por escrito o que vai ser avaliado nas sessões 2, 3 e 5, para não decidir no dia.
@@ -33,12 +33,12 @@
 
 **Avaliação**
 - **3 problemas inéditos** escolhidos por outra pessoa ou sorteados: 1 Easy de arrays/strings, 1 Easy ou Medium de estrutura (`Map`, `Set`, pilha ou fila) e 1 Medium de busca binária, two pointers, janela ou recursão.
-- 40 min por problema. Escreva o README **antes** do código: entrada e saída, restrições, casos extremos e a abordagem em pseudocódigo.
+- 40 min por problema. Escreva, **antes** do código: entrada e saída, restrições, casos extremos e a abordagem em pseudocódigo.
 - Para cada um: código, testes, complexidade de tempo e espaço com justificativa e uma abordagem alternativa descrita.
 
 **Explicação (sem olhar o código):** escreva ou grave em áudio a explicação de por que cada solução funciona e qual entrada a quebraria.
 
-**Registro:** use `diagnosticos/AAAA-MM-DD-final-algoritmos.md`. Inclua a comparação com as tentativas da sessão 1 da semana 1 e com a avaliação quinzenal 1.
+**Registro:** use `exercicios/semana-12/algoritmos.md`. Inclua a comparação com as tentativas da sessão 1 da semana 1 e com a avaliação da semana 2.
 
 ---
 
@@ -62,9 +62,9 @@
 
 **Tempo:** cerca de 130 min de auditoria e 50 min de redação.
 
-Use [`modelos/auditoria-tecnica.md`](../modelos/auditoria-tecnica.md), e a IA só em modo mentor, registrado. É o **entregável 3** do [PDI](../PDI.md#entregáveis-ao-término).
+Registre em `exercicios/semana-12/auditoria.md`. Use a IA só para pedir pistas, e anote quando usar.
 
-**Auditoria:** escolha um fluxo **diferente** do auditado na semana 10 (no ReconPay, no e-commerce em microsserviços ou em outro projeto; ver [projetos/README.md](../projetos/README.md)) e cubra:
+**Auditoria:** escolha um fluxo **diferente** do auditado na semana 10 (no ReconPay, no e-commerce em microsserviços ou em outro projeto) e cubra:
 1. O fluxo completo: a entrada, a lógica, o IO (banco, fila, HTTP) e a saída, com o diagrama.
 2. Os mecanismos: as transações, a concorrência, a idempotência e o tratamento de erros.
 3. Os riscos: falhas parciais, N+1 ou consultas sem índice, autorização e segredos.
@@ -86,26 +86,25 @@ Separe o **observado** do **presumido** e nunca inclua segredos ou dados reais.
 
 **Parte B — Defesa técnica (sem consulta)**
 - Escolha a decisão técnica mais importante do ciclo (por exemplo, a fronteira transacional, a idempotência ou a estratégia de concorrência).
-- Escreva a defesa em [`modelos/decisao-tecnica.md`](../modelos/decisao-tecnica.md): o contexto, as alternativas, as evidências, os trade-offs e quando revisitar.
+- Escreva a defesa em `exercicios/semana-12/defesa.md`: o contexto, as alternativas, as evidências, os trade-offs e quando revisitar.
 - Se possível, **apresente em voz alta** para alguém (um colega, um mentor ou uma gravação) e responda a perguntas.
 
-**Registro:** `diagnosticos/AAAA-MM-DD-avaliacao-final.md`, com o resultado das sessões 2, 3 e 5 na rubrica 0–4 de [AVALIACAO.md](../AVALIACAO.md).
+**Registro:** em `exercicios/semana-12/avaliacao-final.md`, anote para as sessões 2, 3 e 5: o que fiz sozinho, onde precisei de ajuda e o que refazer.
 
 ---
 
-### Sessão 6 — Retrospectiva: níveis 0–4, evidências e próximos 90 dias
+### Sessão 6 — Retrospectiva: evidências e próximos 90 dias
 
 **Tempo:** cerca de 90 min de retrospectiva e 90 min de planejamento do ciclo 2.
 
 **Retrospectiva**
-- Atualize **todo** o mapa de domínio em [`progresso.md`](../progresso.md): o nível inicial, o nível atual e o link da evidência de cada pilar.
-- Preencha a seção "Retrospectiva final" de `progresso.md`: as horas totais reais, os níveis 3 e 4 comprovados, o que ainda não explica sem ajuda e a evidência mais importante de autonomia.
-- Compare as horas planejadas por pilar ([MAPA-DE-PILARES.md](../MAPA-DE-PILARES.md)) com as realizadas.
+- Liste, por tema, o que você já faz sozinho, com o link da evidência.
+- Escreva no diário: as horas reais, o que ainda não explica sem ajuda e a evidência mais importante de autonomia.
 - Responda: como mudou a sua forma de usar IA desde a semana 1?
 
 **Backlog do ciclo 2 (próximos 90 dias)**
-- As lacunas que ficaram em nível ≤2 nos pilares 1 a 6 (prioridade).
-- Os tópicos de aprofundamento (A/X) que o diagnóstico mostrou valerem a pena, como árvores, grafos, programação dinâmica, Java Memory Model, mensageria real, system design e observabilidade.
+- As lacunas das semanas 1 a 8 (prioridade).
+- Os tópicos de aprofundamento que o diagnóstico mostrou valerem a pena, como árvores, grafos, programação dinâmica, Java Memory Model, mensageria real, system design e observabilidade.
 - Um calendário inicial e uma meta verificável por mês.
 
 ---
@@ -113,12 +112,4 @@ Separe o **observado** do **presumido** e nunca inclua segredos ou dados reais.
 ## Entregável da semana
 Um relatório final honesto (a avaliação final, a auditoria e a retrospectiva) e o backlog do segundo ciclo.
 
-## Registro de execução
-- **Horas previstas / realizadas:** 18h / __ h
-- **Evidências (links):**
-- **O que expliquei sem consultar:**
-- **O que precisei pesquisar:**
-- **Uso de IA (nenhum / mentor / acelerador):**
-- **Lacunas e pré-requisitos:**
-- **Revisões D+1 / D+3 / D+7 / D+14 agendadas:**
-- **Nível de domínio antes → depois, com justificativa:**
+> **Terminou?** Registre em [DIARIO.md](../DIARIO.md) e marque a semana no [README](../README.md).

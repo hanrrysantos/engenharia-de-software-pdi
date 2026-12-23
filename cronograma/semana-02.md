@@ -2,10 +2,10 @@
 
 **Período:** 30/12/2026 a 05/01/2027  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
-**Pilares:** 3 (complexidade), 2 (busca), 4 (problemas), 9 (crescimento de funções, somatórios, logaritmos).  
+**Temas:** complexidade, busca, problemas, crescimento de funções, somatórios, logaritmos.  
 **Observação:** é a **semana do Ano-Novo**. Se precisar reduzir, priorize as sessões 3, 5 e 6 e registre as horas reais.
 
-> As convenções (pastas, README por exercício, política de IA) são as mesmas da [semana 1](semana-01.md#como-usar-esta-página). Os exercícios desta semana ficam em `exercicios/semana-02/`.
+> Como estudar: [README](../README.md). Os exercícios desta semana ficam em `exercicios/semana-02/`.
 
 ---
 
@@ -13,7 +13,7 @@
 
 **Tempo:** cerca de 30 min de diagnóstico, 30 min de revisão, 90 min de prática e 30 min de registro.
 
-**Diagnóstico de complexidade (sem IA).** Use [`modelos/diagnostico.md`](../modelos/diagnostico.md).
+**Diagnóstico de complexidade (sem IA).**
 - Para cada trecho, diga **quantas vezes** a linha marcada executa em função de `n`:
   ```java
   // A
@@ -27,7 +27,7 @@
   ```
 - O que significa dizer que um algoritmo é O(n)? Responda com suas palavras, mesmo que de forma imprecisa.
 
-**Revisão ativa:** releia o campo "Lacunas" da semana 1 e escolha 2 exercícios que deram trabalho. Refaça os dois **sem olhar** a solução antiga e com uma entrada diferente.
+**Revisão ativa:** releia a lista "Refazer" do diário e escolha 2 exercícios que deram trabalho. Refaça os dois **sem olhar** a solução antiga e com uma entrada diferente.
 
 **Praticar**
 1. LeetCode 1480 — *Running Sum of 1d Array*.
@@ -42,8 +42,8 @@
 
 **Estudar**
 - O modelo de custo: contar operações básicas em vez de medir segundos.
-- Pilar 9: as funções 1, log n, n, n log n, n², 2ⁿ. Para cada uma, monte uma tabela com n = 10, 100, 1.000 e 10⁶.
-- Pilar 9: os somatórios `1 + 2 + … + n = n(n+1)/2` e `1 + 2 + 4 + … + 2ᵏ = 2ᵏ⁺¹ − 1`, e o logaritmo como "quantas vezes divido por 2 até chegar a 1".
+- Matemática: as funções 1, log n, n, n log n, n², 2ⁿ. Para cada uma, monte uma tabela com n = 10, 100, 1.000 e 10⁶.
+- Matemática: os somatórios `1 + 2 + … + n = n(n+1)/2` e `1 + 2 + 4 + … + 2ᵏ = 2ᵏ⁺¹ − 1`, e o logaritmo como "quantas vezes divido por 2 até chegar a 1".
 - Laços "triangulares" (o trecho B do diagnóstico) e laços que dobram ou dividem por 2 (o trecho C).
 
 **Ler**
@@ -75,7 +75,7 @@
 - [Javadoc — Arrays.sort](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/Arrays.html#sort(int%5B%5D)), que informa o algoritmo usado e o custo.
 
 **Praticar**
-1. Volte a **6 READMEs da semana 1** e preencha (ou corrija) a complexidade de tempo e de espaço, com uma justificativa de uma ou duas frases.
+1. Volte a **6 exercícios da semana 1** e anote (ou corrija) a complexidade de tempo e de espaço, com uma justificativa de uma ou duas frases.
 2. LeetCode 1 — *Two Sum*: só a força bruta, com análise. A versão com `HashMap` fica para a semana 3, mas anote qual seria a ideia.
 3. **(autoral)** Escreva dois métodos que verificam se um array tem duplicatas: um O(n²) e outro O(n log n) usando ordenação. Qual usa mais memória? Ordenar altera a entrada?
 
@@ -132,34 +132,24 @@
 
 ---
 
-### Sessão 6 — Avaliação quinzenal 1: desafio inédito + explicação
+### Sessão 6 — Avaliação 1: desafio inédito + explicação
 
 **Tempo:** cerca de 90 min de avaliação, 50 min de revisão e 40 min de registro.
 
-Copie [`modelos/avaliacao-quinzenal.md`](../modelos/avaliacao-quinzenal.md) para `diagnosticos/AAAA-MM-DD-quinzenal-1.md`.
+Registre em `exercicios/semana-02/avaliacao.md`.
 
 **Avaliação (sem IA nem consulta a soluções; documentação oficial permitida)**
 - Escolha **2 problemas que você nunca viu**: um de arrays e um de strings, nível Easy no LeetCode ou na categoria *Iniciante* do beecrowd. Se possível, peça a outra pessoa que escolha.
 - Para cada um, com 30 min: entrada e saída, casos extremos, código, testes e **complexidade com justificativa**.
 - Depois, explique por escrito, sem olhar o código, por que a solução funciona e qual entrada a quebraria.
 
-**Revisão:** faça as revisões D+7 dos tópicos da semana 1 marcados em `revisoes/`.
+**Revisão:** refaça os itens da lista "Refazer" do diário.
 
-**Registro:** preencha a avaliação quinzenal, atualize os níveis dos pilares 1, 2, 3 e 4 em [`progresso.md`](../progresso.md) e o registro abaixo.
+**Registro:** anote no diário o que já consegue fazer sozinho e o que precisa refazer.
 
 ---
 
 ## Entregável da semana
-Duas análises de complexidade com experimento de dobra (sessão 4) e a avaliação quinzenal 1.
+Duas análises de complexidade com experimento de dobra (sessão 4) e a avaliação 1.
 
-## Registro de execução
-- **Horas previstas / realizadas:** 18h / __ h
-- **Evidências (links):**
-- **O que expliquei sem consultar:**
-- **O que precisei pesquisar:**
-- **Uso de IA (nenhum / mentor / acelerador):**
-- **Lacunas e pré-requisitos:**
-- **Revisões D+1 / D+3 / D+7 / D+14 agendadas:**
-- **Nível de domínio antes → depois, com justificativa:**
-
-> Ao iniciar um tema, ajuste profundidade conforme o diagnóstico. Se o diagnóstico mostrar domínio de um tópico, encurte a sessão correspondente e invista o tempo nas lacunas.
+> **Terminou?** Registre em [DIARIO.md](../DIARIO.md) e marque a semana no [README](../README.md).

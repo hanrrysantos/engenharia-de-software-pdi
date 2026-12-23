@@ -2,10 +2,10 @@
 
 **Período:** 24/02/2027 a 02/03/2027  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
-**Pilares:** 7 (Spring, JPA, idempotência, mensageria), 8 (fronteiras e falhas), 5 (proxies e anotações).  
+**Temas:** Spring, JPA, idempotência, mensageria, fronteiras e falhas, proxies e anotações.  
 **Observação:** uma tecnologia estar presente no projeto não significa que você a domina. O objetivo é **explicar o que o framework faz por você**.
 
-> As convenções são as mesmas da [semana 1](semana-01.md#como-usar-esta-página). Os arquivos desta semana ficam em `exercicios/semana-10/`.
+> Como estudar: [README](../README.md). Os arquivos desta semana ficam em `exercicios/semana-10/`.
 
 **Projeto de estudo:** gere uma aplicação em [start.spring.io](https://start.spring.io/) com Java 21, Maven e as dependências Spring Web, Spring Data JPA, PostgreSQL Driver e Validation. Use o Postgres da semana 9 e porte para ela o domínio de estoque/pedidos das semanas 5, 6 e 9.
 
@@ -137,13 +137,13 @@
 
 ---
 
-### Sessão 6 — Avaliação quinzenal 5: auditoria guiada do ReconPay
+### Sessão 6 — Avaliação 5: auditoria guiada do ReconPay
 
 **Tempo:** cerca de 120 min de auditoria e 60 min de explicação e registro.
 
-Copie [`modelos/auditoria-tecnica.md`](../modelos/auditoria-tecnica.md) e [`modelos/avaliacao-quinzenal.md`](../modelos/avaliacao-quinzenal.md). Sem IA para as conclusões.
+Registre em `exercicios/semana-10/auditoria.md`. Sem IA para as conclusões.
 
-**Auditoria:** no **ReconPay** (ou em outro projeto Java com Spring; ver [projetos/README.md](../projetos/README.md)), escolha **uma rota** e registre **apenas fatos observáveis** (código, logs, SQL e testes):
+**Auditoria:** no **ReconPay** (ou em outro projeto Java com Spring), escolha **uma rota** e registre **apenas fatos observáveis** (código, logs, SQL e testes):
 1. O fluxo: o controller, o service, a fronteira transacional, as consultas (procure N+1 no log de SQL) e a resposta.
 2. As falhas: o que acontece se o banco cair no meio? E se a mesma requisição chegar duas vezes?
 3. A concorrência: há estado mutável em beans? Há risco de lost update?
@@ -152,21 +152,11 @@ Copie [`modelos/auditoria-tecnica.md`](../modelos/auditoria-tecnica.md) e [`mode
 
 Separe com clareza o "comportamento observado" da "intenção presumida".
 
-**Registro:** atualize os níveis do pilar 7 e as observações do pilar 8 em [`progresso.md`](../progresso.md).
+**Registro:** atualize o diário.
 
 ---
 
 ## Entregável da semana
 A auditoria de uma rota do ReconPay com fatos observáveis, mais a aplicação de estudo com o N+1 corrigido e a idempotência.
 
-## Registro de execução
-- **Horas previstas / realizadas:** 18h / __ h
-- **Evidências (links):**
-- **O que expliquei sem consultar:**
-- **O que precisei pesquisar:**
-- **Uso de IA (nenhum / mentor / acelerador):**
-- **Lacunas e pré-requisitos:**
-- **Revisões D+1 / D+3 / D+7 / D+14 agendadas:**
-- **Nível de domínio antes → depois, com justificativa:**
-
-> Ao iniciar um tema, ajuste profundidade conforme o diagnóstico. Se o diagnóstico mostrar domínio de um tópico, encurte a sessão correspondente e invista o tempo nas lacunas.
+> **Terminou?** Registre em [DIARIO.md](../DIARIO.md) e marque a semana no [README](../README.md).

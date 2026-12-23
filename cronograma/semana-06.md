@@ -2,10 +2,10 @@
 
 **Período:** 27/01/2027 a 02/02/2027  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
-**Pilares:** 5 (generics, streams, records, datas), 10 (paradigma funcional vs imperativo), 3 (custo das abstrações).  
+**Temas:** generics, streams, records, datas, paradigma funcional vs imperativo, custo das abstrações.  
 **Observação:** as sessões marcadas como **prioritárias** são as que não devem ser puladas.
 
-> As convenções são as mesmas da [semana 1](semana-01.md#como-usar-esta-página). Os exercícios desta semana ficam em `exercicios/semana-06/`. A miniaplicação de estoque da semana 5 continua.
+> Como estudar: [README](../README.md). Os exercícios desta semana ficam em `exercicios/semana-06/`. A miniaplicação de estoque da semana 5 continua.
 
 ---
 
@@ -89,7 +89,7 @@
 - Streams: a origem, as operações **intermediárias** (preguiçosas) e as **terminais**.
 - `map`, `filter`, `sorted`, `distinct`, `limit`, `reduce` e `collect`, e os coletores `groupingBy`, `counting`, `toMap` (e a colisão de chaves).
 - O **custo**: o stream não é mais rápido que o laço, `sorted` e `distinct` guardam estado, e os efeitos colaterais dentro do stream são um erro. *Parallel streams* só com medição.
-- Pilar 10: **imperativo vs declarativo/funcional**, com vantagens e limites, sem eleger um vencedor.
+- Linguagens: **imperativo vs declarativo/funcional**, com vantagens e limites, sem eleger um vencedor.
 
 **Ler**
 - [Oracle Tutorial — Lambda Expressions](https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html)
@@ -131,32 +131,22 @@
 
 ---
 
-### Sessão 6 — Avaliação quinzenal 3: implementação sem Spring ⭐ prioritária
+### Sessão 6 — Avaliação 3: implementação sem Spring ⭐ prioritária
 
 **Tempo:** cerca de 120 min de implementação e 60 min de explicação e registro.
 
-Copie [`modelos/avaliacao-quinzenal.md`](../modelos/avaliacao-quinzenal.md) para `diagnosticos/AAAA-MM-DD-quinzenal-3.md`.
+Registre em `exercicios/semana-06/avaliacao.md`.
 
 **Avaliação (sem IA)**: implemente uma funcionalidade **nova** no estoque **sem consultar o código das sessões anteriores**. Sugestão: um **relatório de movimentações**, registrando entradas e saídas com data e respondendo "saldo de um produto em uma data" e "top 5 produtos mais movimentados no mês".
 - Use pelo menos um record, um `Comparator` composto, um stream com `groupingBy` e um `Optional`.
 - Escreva testes, incluindo os casos extremos (sem movimentações, mesma data, produto inexistente).
 - No README, registre uma **decisão técnica** (por exemplo, por que guardar movimentações em vez de só o saldo) com a alternativa rejeitada.
 
-**Registro:** atualize os níveis dos pilares 5 e 10 em [`progresso.md`](../progresso.md) e faça as revisões pendentes.
+**Registro:** atualize o diário e refaça os itens pendentes.
 
 ---
 
 ## Entregável da semana
 A miniaplicação Java testada e uma explicação dos trade-offs (streams vs laços, records, imutabilidade).
 
-## Registro de execução
-- **Horas previstas / realizadas:** 18h / __ h
-- **Evidências (links):**
-- **O que expliquei sem consultar:**
-- **O que precisei pesquisar:**
-- **Uso de IA (nenhum / mentor / acelerador):**
-- **Lacunas e pré-requisitos:**
-- **Revisões D+1 / D+3 / D+7 / D+14 agendadas:**
-- **Nível de domínio antes → depois, com justificativa:**
-
-> Ao iniciar um tema, ajuste profundidade conforme o diagnóstico. Se o diagnóstico mostrar domínio de um tópico, encurte a sessão correspondente e invista o tempo nas lacunas.
+> **Terminou?** Registre em [DIARIO.md](../DIARIO.md) e marque a semana no [README](../README.md).

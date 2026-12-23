@@ -2,15 +2,15 @@
 
 **Período:** 23/12/2026 a 29/12/2026  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
-**Pilares:** 1 (lógica), 2 (arrays/strings), 4 (resolução de problemas), 9 (lógica proposicional e aritmética).  
+**Temas:** lógica, arrays/strings, resolução de problemas, lógica proposicional e aritmética.  
 **Observação:** é a **semana do Natal**. Se precisar reduzir, priorize as sessões 1, 3 e 4 e registre as horas reais.
 
 ## Como usar esta página
 - Cada sessão traz **o que estudar**, **onde ler**, **o que praticar** e **o que explicar sem consultar**. Não é preciso procurar material.
 - Exercícios marcados como **(autoral)** são enunciados escritos aqui para você resolver; os demais estão no [LeetCode](https://leetcode.com/problemset/) (nível Easy). Para praticar em português, o [beecrowd](https://judge.beecrowd.com/) (categorias *Iniciante* e *Strings*) serve de alternativa.
-- Não há gabaritos. A política de IA está em [METODOLOGIA.md](../METODOLOGIA.md): **nada de IA no diagnóstico nem na primeira tentativa**.
-- Se não terminar a lista de exercícios, tudo bem: o que sobrar vai para a revisão da sessão 6 ou da semana 2. Fazer poucos exercícios bem feitos (README, testes, explicação) vale mais do que fazer muitos.
-- Para cada exercício, crie `exercicios/semana-01/<nome>/` com o código, os testes e um `README.md` baseado em [`modelos/exercicio.md`](../modelos/exercicio.md).
+- Não há gabaritos. As regras de estudo e de uso de IA estão no [README](../README.md): **nada de IA no diagnóstico nem na primeira tentativa**.
+- Se não terminar a lista de exercícios, tudo bem: o que sobrar vai para a revisão da sessão 6 ou da semana 2. Fazer poucos exercícios bem feitos (com testes e explicação) vale mais do que fazer muitos.
+- Para cada exercício, crie `exercicios/semana-01/<nome>/` com o código, os testes e um comentário de 3 linhas explicando a solução. Só um exercício da semana precisa de `README.md`.
 
 ### Pré-requisito técnico (uma vez, no início da sessão 1, em até 20 min)
 - JDK 21 instalado (`java -version`).
@@ -23,7 +23,7 @@
 
 **Tempo:** cerca de 45 min de diagnóstico, 50 min de estudo, 70 min de prática e 15 min de registro.
 
-**1. Diagnóstico (sem IA nem consulta).** Crie `diagnosticos/AAAA-MM-DD-logica.md` a partir de [`modelos/diagnostico.md`](../modelos/diagnostico.md).
+**1. Diagnóstico (sem IA nem consulta).** Responda no papel ou em `exercicios/semana-01/diagnostico.md`.
 - Rastreie à mão o trecho abaixo e escreva o valor de `i`, `s` e `c` ao fim de cada iteração, depois a saída:
   ```java
   int s = 0, c = 0;
@@ -45,13 +45,13 @@
   ```
 - Reescreva `!(a > 0 && b < 10)` sem o `!` externo.
 - **(autoral)** Em linguagem natural, sem código: dado um array de inteiros, quantos números são pares **e** maiores que a média? Liste as entradas, as saídas e 3 casos extremos.
-- Registre o nível inicial (0–4) e onde travou. Depois compare os rastreamentos com o **debugger** ou com o [Java Visualizer](https://pythontutor.com/java.html).
+- Anote no diário o que acertou e onde travou. Depois compare os rastreamentos com o **debugger** ou com o [Java Visualizer](https://pythontutor.com/java.html).
 
 **2. Estudar**
 - Operadores relacionais e lógicos (`&&`, `||`, `!`), **curto-circuito** e precedência.
 - `if/else if/else`, `switch`, `for`, `while`, `do-while`, `break` e `continue`.
 - Tabela de rastreamento de estado: uma coluna por variável e uma linha por iteração.
-- Pilar 9: proposições, tabela-verdade, implicação e **Leis de De Morgan**.
+- Matemática: proposições, tabela-verdade, implicação e **Leis de De Morgan**.
 
 **Ler**
 - [Oracle Tutorial — Operators](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/operators.html)
@@ -76,14 +76,14 @@
 - Checklist de casos extremos: vazio, 1 elemento, todos iguais, negativos, zero, limites de `int` (`Integer.MAX_VALUE`) e entrada já ordenada ou invertida.
 - Métodos estáticos pequenos: separar a lógica do `main` para conseguir testar.
 - JUnit 5: `@Test`, `assertEquals`, `assertTrue` e `assertThrows`.
-- Pilar 9: divisão inteira, `%` com números negativos em Java (`-7 % 3`), divisibilidade e overflow.
+- Matemática: divisão inteira, `%` com números negativos em Java (`-7 % 3`), divisibilidade e overflow.
 
 **Ler**
 - [Oracle Tutorial — Primitive Data Types](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html), com atenção aos intervalos de `int` e `long`.
 - [JLS §15.17.3 — Remainder Operator %](https://docs.oracle.com/javase/specs/jls/se21/html/jls-15.html#jls-15.17.3)
 - [JUnit 5 — Writing Tests](https://junit.org/junit5/docs/current/user-guide/#writing-tests)
 
-**Praticar.** Para cada problema, escreva o README **antes** de codar: entrada, saída, casos extremos e pseudocódigo.
+**Praticar.** Para cada problema, escreva em um comentário, **antes** de codar: entrada, saída, casos extremos e pseudocódigo.
 1. **(autoral)** Soma dos dígitos de um inteiro, que pode ser negativo, **sem converter para String**.
 2. **(autoral)** Verificar se um inteiro é palíndromo numérico (`12321`) sem String. O que acontece com `Integer.MAX_VALUE`?
 3. **(autoral)** Ano bissexto: escreva a regra como proposição lógica antes do código e teste 1900, 2000, 2024 e 2023.
@@ -159,7 +159,7 @@
 **Estudar (30 min)**
 - **Two pointers**: um índice em cada ponta, ou um ponteiro de leitura e outro de escrita.
 - **Frequência com array** vs **laços aninhados**: compare de forma intuitiva quantas operações cada um faz para n = 10, 1.000 e 100.000. Big O formal é tema da semana 2.
-- Pilar 9: a soma `1 + 2 + … + n = n(n+1)/2`, e por que ela pode estourar `int`.
+- Matemática: a soma `1 + 2 + … + n = n(n+1)/2`, e por que ela pode estourar `int`.
 
 **Praticar (escolha 4 ou 5)**
 1. LeetCode 217 — *Contains Duplicate*: força bruta, depois ordenando. A versão com `Set` fica para a semana 3.
@@ -169,7 +169,7 @@
 5. LeetCode 26 — *Remove Duplicates from Sorted Array*.
 6. LeetCode 121 — *Best Time to Buy and Sell Stock*: força bruta e depois uma passada.
 
-**Justificativa obrigatória no README de cada problema:** por que funciona, qual caso extremo você testou e o que mudaria se o array **não** estivesse ordenado (quando o problema fala em ordenação).
+**Justificativa em cada problema (comentário no código):** por que funciona, qual caso extremo você testou e o que mudaria se o array **não** estivesse ordenado (quando o problema fala em ordenação).
 
 ---
 
@@ -188,23 +188,12 @@
 3. **(autoral)** Dado um array de inteiros, encontre o comprimento da maior sequência **estritamente crescente contígua**. Defina você mesmo os casos extremos.
 
 **Registro**
-- Preencha o diagnóstico final (nível antes → depois) em `diagnosticos/`.
-- Crie em `revisoes/` os arquivos de revisão para os tópicos mais frágeis, com datas D+1, D+3, D+7 e D+14.
-- Preencha o "Registro de execução" abaixo e a linha da semana em [`progresso.md`](../progresso.md).
+- Compare com o diagnóstico da sessão 1: o que você já consegue fazer sozinho?
+- Coloque os tópicos mais frágeis na lista "Refazer" do diário.
 
 ---
 
 ## Entregável da semana
-Explicar algoritmos de varredura e apresentar soluções Java com casos de borda: pelo menos **6 exercícios** em `exercicios/semana-01/`, cada um com testes JUnit e README.
+Explicar algoritmos de varredura e apresentar soluções Java com casos de borda: pelo menos **6 exercícios** em `exercicios/semana-01/`, cada um com testes JUnit, e um deles com README.
 
-## Registro de execução
-- **Horas previstas / realizadas:** 18h / __ h
-- **Evidências (links):**
-- **O que expliquei sem consultar:**
-- **O que precisei pesquisar:**
-- **Uso de IA (nenhum / mentor / acelerador):**
-- **Lacunas e pré-requisitos:**
-- **Revisões D+1 / D+3 / D+7 / D+14 agendadas:**
-- **Nível de domínio antes → depois, com justificativa:**
-
-> Ao iniciar um tema, ajuste profundidade conforme o diagnóstico. Se o diagnóstico mostrar domínio de um tópico, encurte a sessão correspondente e invista o tempo nas lacunas.
+> **Terminou?** Registre em [DIARIO.md](../DIARIO.md) e marque a semana no [README](../README.md).

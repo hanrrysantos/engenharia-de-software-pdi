@@ -1,36 +1,60 @@
-# PDI — Engenharia de Software e Backend Java
+# PDI — Base de Engenharia de Software e Java
 
-**Período:** 23/12/2026 a 16/03/2027 · **12 semanas** · **6 dias/semana** · **3h/dia** · **216h planejadas**.
+**Objetivo:** resolver, explicar e investigar código por conta própria, usando a IA como apoio e não como dependência.
 
-> Propósito: consolidar fundamentos e exercer responsabilidade técnica pelo código, inclusive quando a IA ajudou a produzi-lo. O alvo é conseguir **explicar, implementar, investigar, validar e justificar** escolhas por conta própria.
+**Período:** 23/12/2026 a 16/03/2027 · 6 sessões de 3h por semana · 1 dia livre
 
-## Comece aqui
+## O que fazer hoje
+1. Abra a semana atual na tabela abaixo e vá para a próxima sessão.
+2. Faça a sessão.
+3. Anote 5 linhas no [DIARIO.md](DIARIO.md) e faça o commit.
 
-1. Leia [PDI.md](PDI.md) para as regras do ciclo.
-2. Consulte [MAPA-DE-PILARES.md](MAPA-DE-PILARES.md) e os escopos em [`pilares/`](pilares/).
-3. Abra a [semana atual](cronograma/README.md); execute os seis dias de estudo e deixe um dia de descanso.
-4. Antes de cada tema, copie [`modelos/diagnostico.md`](modelos/diagnostico.md) e avalie o que já sabe.
-5. Registre tempo **real**, evidências e próximos passos em [`progresso.md`](progresso.md).
-6. Use as políticas de [IA e aprendizagem](METODOLOGIA.md), de [avaliação](AVALIACAO.md) e de [revisão](REVISOES.md).
+É só isso. Todo o conteúdo está nas páginas das semanas.
 
-## Links de navegação
+## Semanas
 
-- [Regras e metas centrais](PDI.md)
-- [Mapa e horas dos 12 pilares](MAPA-DE-PILARES.md)
-- [Cronograma de 12 semanas](cronograma/README.md)
-- [Diagnósticos](diagnosticos/README.md)
-- [Exercícios](exercicios/README.md)
-- [Auditoria dos projetos pessoais](projetos/README.md)
-- [Modelos reutilizáveis](modelos/README.md)
-- [Acompanhamento](progresso.md)
+| Feita | Semana | Datas | Tema |
+|:---:|---|---|---|
+| ⬜ | [1](cronograma/semana-01.md) | 23/12–29/12 | Lógica aplicada, arrays e strings |
+| ⬜ | [2](cronograma/semana-02.md) | 30/12–05/01 | Complexidade: primeiro olhar sobre Big O |
+| ⬜ | [3](cronograma/semana-03.md) | 06/01–12/01 | Collections e escolha de estruturas |
+| ⬜ | [4](cronograma/semana-04.md) | 13/01–19/01 | Busca, ordenação, recursão e padrões |
+| ⬜ | [5](cronograma/semana-05.md) | 20/01–26/01 | Java Core: objetos e contratos |
+| ⬜ | [6](cronograma/semana-06.md) | 27/01–02/02 | Java Core: Collections e APIs |
+| ⬜ | [7](cronograma/semana-07.md) | 03/02–09/02 | Computador, SO, Linux e JVM |
+| ⬜ | [8](cronograma/semana-08.md) | 10/02–16/02 | Concorrência e performance |
+| ⬜ | [9](cronograma/semana-09.md) | 17/02–23/02 | Redes, SQL e transações |
+| ⬜ | [10](cronograma/semana-10.md) | 24/02–02/03 | Spring, JPA e comunicação entre serviços |
+| ⬜ | [11](cronograma/semana-11.md) | 03/03–09/03 | Engenharia, testes, segurança e operação |
+| ⬜ | [12](cronograma/semana-12.md) | 10/03–16/03 | Consolidação, auditoria e avaliação final |
 
-## Regras simples
+As datas são um limite: terminou antes, avance. Atrasou, continue de onde parou.
 
-- **Primeiro pensar → pesquisar documentação → pedir pistas → usar IA para acelerar.**
-- Código que funciona não basta: explique comportamento, alternativas e limites.
-- Seu trabalho na faculdade e em projetos continua em paralelo; só registre horas do PDI quando a atividade cumprir uma meta explícita e tiver evidência.
-- **12 pilares não significam domínio integral de 12 áreas em 216h.** O primeiro ciclo aprofunda os fundamentos e introduz áreas complementares.
+## Como estudar cada sessão
+1. **Relembre (15 min):** refaça, sem olhar, algo da sessão anterior ou da lista "Refazer" do diário.
+2. **Estude** o conceito e as leituras da sessão.
+3. **Tente sozinho** por 25 minutos, sem IA.
+4. **Teste** um caso normal e pelo menos dois casos extremos.
+5. **Explique** em 3 linhas por que funciona, em um comentário no topo do código.
 
-## Como publicar
+Se faltar tempo, corte exercícios, não a etapa de relembrar. Se já domina um tópico, encurte a sessão.
 
-Crie um repositório vazio no GitHub e copie o **conteúdo desta pasta** para a raiz dele. Faça o primeiro commit. Não compartilhe segredos, `.env`, tokens ou dados reais dos projetos.
+## Quando travar
+1. Escreva o que esperava e o que aconteceu.
+2. Reproduza com a menor entrada possível.
+3. Leia o erro, use o debugger e consulte a documentação.
+4. Mude uma coisa por vez.
+5. Só então peça uma **pista** à IA. Se acabar vendo a solução, apague e refaça do zero.
+
+**Nunca use IA** em diagnóstico, avaliação ou na primeira tentativa. Quando ela ajudar, anote no diário.
+
+## Como saber se aprendi
+**Consigo resolver uma variação nova, sem ajuda, testar e explicar por que funciona?**
+
+- **Sim:** ✅ avance.
+- **Não:** 🔁 coloque em "Refazer" no diário e tente de novo em 3 e em 7 dias.
+
+## Onde salvar
+- O código vai em `exercicios/semana-XX/<nome>/`, com testes.
+- Só **um** exercício por semana, o mais importante, precisa de `README.md`: problema, abordagem, custo, casos extremos e alternativa.
+- Nunca publique senhas, tokens, `.env` ou dados reais.
