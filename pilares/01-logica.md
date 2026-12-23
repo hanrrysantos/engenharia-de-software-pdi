@@ -1,7 +1,7 @@
 # Pilar 01 — Lógica e pensamento computacional
 
 **Orçamento no ciclo 1:** 16 horas (flexível, inclui diagnóstico).  
-**Pré-requisito principal/relação:** [02-algoritmos](./02-algoritmos.md) (relação de estudo, não bloqueio automático).
+**Pré-requisito principal/relação:** nenhum; é o ponto de partida.
 
 ## Essenciais (E)
 - Decomposição, abstração e reconhecimento de padrões

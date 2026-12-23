@@ -1,6 +1,6 @@
 # Semana 11 — Engenharia, testes, segurança e operação
 
-**Período:** 27/01/2027 a 02/02/2027  
+**Período:** 03/03/2027 a 09/03/2027  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
 **Pilares:** 8 (testes, depuração, design, refatoração), 12 (segurança), 11 (Docker, CI, logs).  
 **Observação:** os pilares 8, 11 e 12 têm cobertura **seletiva e integrada**. Use a aplicação Spring da semana 10 como laboratório.

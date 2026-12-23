@@ -1,6 +1,6 @@
 # Semana 12 — Consolidação, auditoria e avaliação final
 
-**Período:** 03/02/2027 a 09/02/2027  
+**Período:** 10/03/2027 a 16/03/2027  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
 **Pilares:** todos, com ênfase em comprovar o nível 3 nos conteúdos selecionados.  
 **Observação:** a meta é **comprovar o progresso**, não declarar domínio pleno de todos os pilares.

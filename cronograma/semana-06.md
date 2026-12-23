@@ -1,9 +1,9 @@
 # Semana 06 — Java Core: Collections e APIs
 
-**Período:** 23/12/2026 a 29/12/2026  
+**Período:** 27/01/2027 a 02/02/2027  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
 **Pilares:** 5 (generics, streams, records, datas), 10 (paradigma funcional vs imperativo), 3 (custo das abstrações).  
-**Observação:** é a **semana do Natal**. Reduza o escopo se necessário e registre as horas reais. As sessões marcadas como **prioritárias** são as que não devem ser puladas.
+**Observação:** as sessões marcadas como **prioritárias** são as que não devem ser puladas.
 
 > As convenções são as mesmas da [semana 1](semana-01.md#como-usar-esta-página). Os exercícios desta semana ficam em `exercicios/semana-06/`. A miniaplicação de estoque da semana 5 continua.
 

@@ -1,6 +1,6 @@
 # Semana 05 — Java Core: objetos e contratos
 
-**Período:** 16/12/2026 a 22/12/2026  
+**Período:** 20/01/2027 a 26/01/2027  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
 **Pilares:** 5 (Java Core e OO), 10 (passagem de parâmetros e tipagem), 8 (design e testes).
 

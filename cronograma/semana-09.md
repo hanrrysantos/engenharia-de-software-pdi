@@ -1,13 +1,13 @@
 # Semana 09 — Redes, SQL e transações
 
-**Período:** 13/01/2027 a 19/01/2027  
+**Período:** 17/02/2027 a 23/02/2027  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
 **Pilares:** 7 (redes, HTTP, SQL, transações), 6 (sockets e concorrência no banco), 12 (HTTPS, em nível de visão geral).  
 **Observação:** use um banco local de demonstração, **sem dados pessoais**.
 
 > As convenções são as mesmas da [semana 1](semana-01.md#como-usar-esta-página). Os arquivos desta semana ficam em `exercicios/semana-09/`.
 
-**Ambiente:** suba um PostgreSQL local com Docker, ou com o PostgreSQL instalado no WSL:
+**Ambiente:** suba um PostgreSQL local com Docker:
 ```bash
 docker run --name pdi-pg -e POSTGRES_PASSWORD=pdi -p 5432:5432 -d postgres:16
 docker exec -it pdi-pg psql -U postgres

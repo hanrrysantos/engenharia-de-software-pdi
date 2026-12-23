@@ -1,6 +1,6 @@
 # Semana 10 — Spring, JPA e comunicação entre serviços
 
-**Período:** 20/01/2027 a 26/01/2027  
+**Período:** 24/02/2027 a 02/03/2027  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
 **Pilares:** 7 (Spring, JPA, idempotência, mensageria), 8 (fronteiras e falhas), 5 (proxies e anotações).  
 **Observação:** uma tecnologia estar presente no projeto não significa que você a domina. O objetivo é **explicar o que o framework faz por você**.

@@ -1,6 +1,6 @@
 # Semana 08 — Concorrência e performance
 
-**Período:** 06/01/2027 a 12/01/2027  
+**Período:** 10/02/2027 a 16/02/2027  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
 **Pilares:** 6 (concorrência), 3 (medição vs análise), 9 (lei de Amdahl, percentis).
 

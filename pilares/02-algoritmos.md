@@ -1,7 +1,7 @@
 # Pilar 02 — Algoritmos e estruturas de dados
 
 **Orçamento no ciclo 1:** 23 horas (flexível, inclui diagnóstico).  
-**Pré-requisito principal/relação:** [03-complexidade](./03-complexidade.md) (relação de estudo, não bloqueio automático).
+**Pré-requisito principal/relação:** [01-logica](./01-logica.md) (relação de estudo, não bloqueio automático).
 
 ## Essenciais (E)
 - Arrays, matrizes e strings
