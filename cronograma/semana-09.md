@@ -1,6 +1,6 @@
 # Semana 09 — Redes, SQL e transações
 
-**Período:** 13/01/2027 a 19/01/2027  
+**Período:** 17/02/2027 a 23/02/2027  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
 **Pilares:** 7 (redes, HTTP, SQL, transações), 6 (sockets e concorrência no banco), 12 (HTTPS, em nível de visão geral).  
 **Observação:** use um banco local de demonstração, **sem dados pessoais**.

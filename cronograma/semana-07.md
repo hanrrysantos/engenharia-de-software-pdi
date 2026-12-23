@@ -1,9 +1,9 @@
 # Semana 07 — Computador, SO, Linux e JVM
 
-**Período:** 30/12/2026 a 05/01/2027  
+**Período:** 03/02/2027 a 09/02/2027  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
 **Pilares:** 6 (sistemas, SO, JVM), 10 (compilação, bytecode, JIT), 11 (Linux).  
-**Observação:** é a **semana do Ano-Novo**. Mantenha a flexibilidade e não acumule horas fictícias. As sessões **prioritárias** estão marcadas com ⭐.
+**Observação:** as sessões **prioritárias** estão marcadas com ⭐.
 
 > As convenções são as mesmas da [semana 1](semana-01.md#como-usar-esta-página). Os experimentos desta semana ficam em `exercicios/semana-07/`.
 

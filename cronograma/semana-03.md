@@ -1,6 +1,6 @@
 # Semana 03 — Collections e escolha de estruturas
 
-**Período:** 02/12/2026 a 08/12/2026  
+**Período:** 06/01/2027 a 12/01/2027  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
 **Pilares:** 2 (estruturas), 3 (custo das operações), 5 (API Java), 4 (problemas).
 

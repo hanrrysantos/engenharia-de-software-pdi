@@ -1,8 +1,9 @@
 # Semana 02 — Complexidade: primeiro olhar sobre Big O
 
-**Período:** 25/11/2026 a 01/12/2026  
+**Período:** 30/12/2026 a 05/01/2027  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
-**Pilares:** 3 (complexidade), 2 (busca), 4 (problemas), 9 (crescimento de funções, somatórios, logaritmos).
+**Pilares:** 3 (complexidade), 2 (busca), 4 (problemas), 9 (crescimento de funções, somatórios, logaritmos).  
+**Observação:** é a **semana do Ano-Novo**. Se precisar reduzir, priorize as sessões 3, 5 e 6 e registre as horas reais.
 
 > As convenções (pastas, README por exercício, política de IA) são as mesmas da [semana 1](semana-01.md#como-usar-esta-página). Os exercícios desta semana ficam em `exercicios/semana-02/`.
 

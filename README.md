@@ -1,6 +1,6 @@
 # PDI — Engenharia de Software e Backend Java
 
-**Período:** 18/11/2026 a 09/02/2027 · **12 semanas** · **6 dias/semana** · **3h/dia** · **216h planejadas**.
+**Período:** 23/12/2026 a 16/03/2027 · **12 semanas** · **6 dias/semana** · **3h/dia** · **216h planejadas**.
 
 > Propósito: consolidar fundamentos e exercer responsabilidade técnica pelo código, inclusive quando a IA ajudou a produzi-lo. O alvo é conseguir **explicar, implementar, investigar, validar e justificar** escolhas por conta própria.
 

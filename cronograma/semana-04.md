@@ -1,6 +1,6 @@
 # Semana 04 — Busca, ordenação, recursão e padrões
 
-**Período:** 09/12/2026 a 15/12/2026  
+**Período:** 13/01/2027 a 19/01/2027  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
 **Pilares:** 2 (ordenação, busca, recursão), 3 (custo), 4 (padrões), 9 (indução, recorrências simples).  
 **Observação:** não é preciso forçar técnicas avançadas de programação competitiva.

@@ -7,7 +7,7 @@ Desenvolver autonomia como engenheiro de software com foco em **backend Java**, 
 
 | Parâmetro | Definição |
 |---|---|
-| Início / fim | **18/11/2026 a 09/02/2027**, em 12 períodos de 7 dias |
+| Início / fim | **23/12/2026 a 16/03/2027**, em 12 períodos de 7 dias |
 | Dedicação | **18h/semana**, 6 sessões de 3h, com 1 dia livre |
 | Total planejado | **216h** (não é garantia de tempo efetivamente estudado) |
 | Equilíbrio | Fundamentos gerais + Java backend |

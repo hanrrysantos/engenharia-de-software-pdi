@@ -1,8 +1,9 @@
 # Semana 01 — Lógica aplicada, arrays e strings
 
-**Período:** 18/11/2026 a 24/11/2026  
+**Período:** 23/12/2026 a 29/12/2026  
 **Carga planejada:** 18h = 6 sessões de 3h; **1 dia livre**.  
-**Pilares:** 1 (lógica), 2 (arrays/strings), 4 (resolução de problemas), 9 (lógica proposicional e aritmética).
+**Pilares:** 1 (lógica), 2 (arrays/strings), 4 (resolução de problemas), 9 (lógica proposicional e aritmética).  
+**Observação:** é a **semana do Natal**. Se precisar reduzir, priorize as sessões 1, 3 e 4 e registre as horas reais.
 
 ## Como usar esta página
 - Cada sessão traz **o que estudar**, **onde ler**, **o que praticar** e **o que explicar sem consultar**. Não é preciso procurar material.
