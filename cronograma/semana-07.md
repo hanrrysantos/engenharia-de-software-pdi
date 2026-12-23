@@ -7,7 +7,13 @@
 
 > As convenções são as mesmas da [semana 1](semana-01.md#como-usar-esta-página). Os experimentos desta semana ficam em `exercicios/semana-07/`.
 
-**Ambiente:** como você usa Windows, instale o **WSL2 com Ubuntu** para os experimentos Linux ([guia da Microsoft](https://learn.microsoft.com/windows/wsl/install)) e instale o JDK 21 dentro dele.
+**Ambiente:** o macOS não tem `/proc` nem `free`, então use um container **Ubuntu com Docker** para os experimentos Linux e instale o JDK 21 dentro dele. No Windows, a alternativa é o [WSL2](https://learn.microsoft.com/windows/wsl/install).
+```bash
+docker run -it --name pdi-linux ubuntu:24.04 bash
+# dentro do container:
+apt update && apt install -y openjdk-21-jdk procps psmisc lsof less
+```
+Para abrir outro terminal no mesmo container, use `docker exec -it pdi-linux bash`.
 
 **Livro base (gratuito):** [Operating Systems: Three Easy Pieces (OSTEP)](https://pages.cs.wisc.edu/~remzi/OSTEP/).
 
@@ -30,7 +36,7 @@
 **Ler**
 - OSTEP, capítulos 4 (*The Abstraction: The Process*) e 5 (*Process API*).
 
-**Praticar (WSL)**
+**Praticar (Linux)**
 1. Use `ps aux`, `top` (ou `htop`) e `pstree` para encontrar um processo `java` rodando.
 2. **(autoral)** Rode um programa Java que fica em laço, encontre o PID e leia `/proc/<PID>/status`. Anote `VmRSS`, `Threads` e `State`.
 3. Conte quantas threads uma JVM "vazia" (um `main` que só dorme) cria, e investigue quais são com `jcmd <PID> Thread.print`.

@@ -1,7 +1,7 @@
 # Pilar 06 — Sistemas computacionais, SO, JVM e concorrência
 
 **Orçamento no ciclo 1:** 19 horas (flexível, inclui diagnóstico).  
-**Pré-requisito principal/relação:** [07-backend](./07-backend.md) (relação de estudo, não bloqueio automático).
+**Pré-requisito principal/relação:** [05-java](./05-java.md) (relação de estudo, não bloqueio automático).
 
 ## Essenciais (E)
 - CPU, cache, RAM, disco, processos, threads e memória virtual

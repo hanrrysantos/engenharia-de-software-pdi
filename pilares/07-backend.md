@@ -1,7 +1,7 @@
 # Pilar 07 — Backend, redes, bancos e sistemas distribuídos
 
 **Orçamento no ciclo 1:** 21 horas (flexível, inclui diagnóstico).  
-**Pré-requisito principal/relação:** [08-engenharia](./08-engenharia.md) (relação de estudo, não bloqueio automático).
+**Pré-requisito principal/relação:** [05-java](./05-java.md) (relação de estudo, não bloqueio automático).
 
 ## Essenciais (E)
 - HTTP, HTTPS, DNS, TCP/IP e ciclo de requisição

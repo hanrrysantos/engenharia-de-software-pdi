@@ -1,7 +1,7 @@
 # Pilar 04 — Resolução de problemas e LeetCode
 
 **Orçamento no ciclo 1:** 20 horas (flexível, inclui diagnóstico).  
-**Pré-requisito principal/relação:** [01-logica](./01-logica.md) (relação de estudo, não bloqueio automático).
+**Pré-requisito principal/relação:** [02-algoritmos](./02-algoritmos.md) e [03-complexidade](./03-complexidade.md) (relação de estudo, não bloqueio automático).
 
 ## Essenciais (E)
 - Interpretação e testes de mesa

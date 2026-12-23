@@ -1,7 +1,7 @@
 # Pilar 05 — Java Core e orientação a objetos
 
 **Orçamento no ciclo 1:** 25 horas (flexível, inclui diagnóstico).  
-**Pré-requisito principal/relação:** [06-sistemas](./06-sistemas.md) (relação de estudo, não bloqueio automático).
+**Pré-requisito principal/relação:** [01-logica](./01-logica.md) (relação de estudo, não bloqueio automático).
 
 ## Essenciais (E)
 - Primitivos, referências, passagem por valor, igualdade e hashCode

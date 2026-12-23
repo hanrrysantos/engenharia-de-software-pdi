@@ -7,7 +7,7 @@
 
 > As convenções são as mesmas da [semana 1](semana-01.md#como-usar-esta-página). Os arquivos desta semana ficam em `exercicios/semana-09/`.
 
-**Ambiente:** suba um PostgreSQL local com Docker, ou com o PostgreSQL instalado no WSL:
+**Ambiente:** suba um PostgreSQL local com Docker:
 ```bash
 docker run --name pdi-pg -e POSTGRES_PASSWORD=pdi -p 5432:5432 -d postgres:16
 docker exec -it pdi-pg psql -U postgres

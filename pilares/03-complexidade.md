@@ -1,7 +1,7 @@
 # Pilar 03 — Complexidade e análise de algoritmos
 
 **Orçamento no ciclo 1:** 12 horas (flexível, inclui diagnóstico).  
-**Pré-requisito principal/relação:** [04-problemas](./04-problemas.md) (relação de estudo, não bloqueio automático).
+**Pré-requisito principal/relação:** [02-algoritmos](./02-algoritmos.md) (relação de estudo, não bloqueio automático).
 
 ## Essenciais (E)
 - Big O em tempo e espaço
